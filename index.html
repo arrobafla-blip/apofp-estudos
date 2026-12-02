@@ -7,6 +7,72 @@
 :root{--navy:#14243a;--navy2:#203653;--orange:#e58b45;--cream:#f6f3ed;--paper:#fffefa;--ink:#263448;--muted:#778294;--line:#e8e5de;--green:#467c68;--red:#b95c54;--shadow:0 10px 30px #17263a0b}
 *{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font:15px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}button,input,select{font:inherit}button{cursor:pointer}.app{min-height:100vh;display:grid;grid-template-columns:250px 1fr}.side{background:var(--navy);color:#fff;padding:28px 18px;display:flex;flex-direction:column;gap:26px}.brand{padding:0 12px}.brand small{color:#aeb9c7;letter-spacing:.16em;font-size:10px;font-weight:700}.brand h1{font-size:22px;line-height:1.15;margin:7px 0 3px}.brand p{color:#b7c2ce;font-size:12px;margin:0}.area{display:inline-block;background:#344a63;color:#f5c18e;border-radius:20px;padding:4px 10px;font-size:11px;margin-top:12px}.nav{display:grid;gap:5px}.nav button{border:0;background:transparent;color:#c6d0dc;text-align:left;padding:11px 13px;border-radius:9px;display:flex;gap:12px;align-items:center;font-size:13px}.nav button.active,.nav button:hover{background:#2a405a;color:white}.nav .ico{width:19px;text-align:center}.sidefoot{margin-top:auto;color:#9eacbc;font-size:11px;padding:0 12px}.main{min-width:0}.top{height:72px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 36px;background:#fbfaf7}.top small{color:var(--muted)}.top strong{font-size:13px}.content{max-width:1240px;margin:auto;padding:34px 36px 60px}.eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:.15em;color:var(--orange);font-weight:800}.heading{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:25px}.heading h2{font-size:29px;letter-spacing:-.04em;margin:5px 0}.heading p{color:var(--muted);margin:0}.btn{border:0;background:var(--navy);color:white;padding:11px 16px;border-radius:8px;font-weight:650;font-size:12px}.btn.orange{background:var(--orange);color:#241b14}.btn.light{background:#f1eee7;color:var(--ink)}.grid{display:grid;gap:16px}.stats{grid-template-columns:repeat(4,minmax(0,1fr));margin:22px 0}.card{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:19px;box-shadow:var(--shadow)}.statlabel{font-size:11px;color:var(--muted)}.statnum{font-size:28px;font-weight:750;letter-spacing:-.04em;margin:5px 0}.statnote{font-size:11px;color:var(--muted)}.dashboard{grid-template-columns:1.35fr 1fr}.card h3{font-size:15px;margin:0 0 14px}.progress{height:8px;background:#eeeae2;border-radius:20px;overflow:hidden}.progress span{display:block;height:100%;background:var(--orange);border-radius:20px}.rowline{display:flex;justify-content:space-between;gap:15px;align-items:center;margin:13px 0 7px;font-size:12px}.muted{color:var(--muted)}.pill{font-size:10px;padding:4px 8px;border-radius:20px;background:#f4eee4;color:#93602e}.task{display:flex;gap:10px;align-items:flex-start;padding:11px 0;border-bottom:1px solid var(--line);font-size:12px}.task:last-child{border:0}.task input{accent-color:var(--green);margin-top:3px}.view{display:none}.view.active{display:block}.two{grid-template-columns:1fr 1fr}.subject{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}.subject:last-child{border:0}.subject b{font-size:13px}.subject small{display:block;color:var(--muted);font-size:11px}.tag{font-size:10px;background:#edf1f4;color:#53677c;padding:4px 7px;border-radius:5px}.topic{padding:13px 0;border-bottom:1px solid var(--line)}.topic label{display:flex;gap:10px;align-items:flex-start;font-size:13px}.topic input{accent-color:var(--green);margin-top:4px}.topic small{display:block;color:var(--muted);margin:4px 0 0 25px;font-size:11px}.quizq{font-weight:650;font-size:15px;margin:12px 0}.option{display:block;border:1px solid var(--line);padding:12px;border-radius:8px;margin:8px 0;font-size:13px;cursor:pointer}.option:hover{border-color:var(--orange)}.option input{margin-right:9px;accent-color:var(--orange)}.feedback{margin-top:12px;padding:12px;border-radius:8px;background:#eef3ef;font-size:12px;display:none}.feedback.bad{background:#f8eeee}.flash{background:#f7f2e9;border:1px solid #eadfcd;border-radius:12px;padding:24px;text-align:center;min-height:180px;display:grid;place-content:center;gap:12px}.flash strong{font-size:20px}.field{padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:white;color:var(--ink)}.notice{font-size:12px;background:#fff6e9;border-left:3px solid var(--orange);padding:12px 14px;border-radius:5px;color:#6d573e;margin:16px 0}.footnote{font-size:11px;color:var(--muted);margin-top:18px}.mobile{display:none}
 @media(max-width:850px){.app{grid-template-columns:1fr}.side{padding:14px;gap:12px}.brand{display:flex;align-items:center;gap:12px}.brand h1{font-size:18px}.brand p,.brand small,.area,.sidefoot{display:none}.nav{display:flex;overflow:auto}.nav button{white-space:nowrap;padding:9px 11px}.top{height:54px;padding:0 18px}.content{padding:25px 18px}.stats{grid-template-columns:repeat(2,1fr)}.dashboard,.two{grid-template-columns:1fr}.heading{align-items:flex-start;flex-direction:column}.heading h2{font-size:25px}}
+
+/* Layout refinado: tablet primeiro, depois desktop */
+:root{--touch:48px}
+html{scroll-behavior:smooth}
+button,.option,.nav button{min-height:var(--touch)}
+.content{max-width:1440px;padding:30px clamp(22px,3vw,48px) 64px}
+.card{padding:clamp(18px,2vw,26px);border-radius:15px}
+.heading{margin-bottom:28px}
+.heading h2{font-size:clamp(26px,3vw,34px)}
+.nav button{min-height:46px}
+.topic-group{background:var(--paper);border:1px solid var(--line);border-radius:13px;margin:12px 0;overflow:hidden}
+.topic-group summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:17px 19px;min-height:66px;background:#fbfaf6}
+.topic-group summary::-webkit-details-marker{display:none}
+.topic-group summary:after{content:"＋";font-size:18px;color:var(--orange);font-weight:700}
+.topic-group[open] summary:after{content:"−"}
+.topic-group summary b{font-size:14px}
+.topic-group summary small{display:block;color:var(--muted);font-size:11px;margin-top:3px;font-weight:400}
+.topic-group .topic-list{padding:0 19px}
+.topic-group .topic:last-child{border-bottom:0}
+.topic-count{font-size:11px;background:#f1eee7;border-radius:30px;padding:5px 9px;white-space:nowrap;color:#667184}
+.topic label{min-height:36px}
+.topic input{width:17px;height:17px;flex:none}
+.topic small{line-height:1.55}
+.section-intro{display:flex;justify-content:space-between;align-items:center;gap:16px;margin:24px 0 10px}
+.section-intro h3{margin:0;font-size:17px}
+.section-intro p{margin:3px 0 0;color:var(--muted);font-size:12px}
+.section-mark{font-size:11px;letter-spacing:.1em;color:var(--orange);font-weight:800}
+@media (min-width:851px) and (max-width:1180px){
+ .app{grid-template-columns:218px minmax(0,1fr)}
+ .side{padding:22px 13px;gap:20px}
+ .brand{padding:0 8px}
+ .brand h1{font-size:20px}
+ .nav button{padding:10px 9px;font-size:12px;gap:9px}
+ .top{padding:0 26px}
+ .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .dashboard{grid-template-columns:1fr}
+ .content{padding:26px 24px 54px}
+}
+@media (max-width:850px){
+ .app{display:flex;flex-direction:column}
+ .side{position:sticky;top:0;z-index:20;padding:10px 12px 9px;gap:9px;box-shadow:0 5px 18px #14243a18}
+ .brand{padding:0 5px}
+ .brand h1{font-size:16px;line-height:1.05;margin:0}
+ .nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;overflow:visible}
+ .nav button{min-height:54px;white-space:normal;display:flex;flex-direction:column;justify-content:center;gap:2px;text-align:center;padding:5px 3px;font-size:10px;line-height:1.15}
+ .nav .ico{width:auto;font-size:16px}
+ .top{height:50px;padding:0 16px}
+ .content{padding:22px 16px 48px}
+ .stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .dashboard,.two{grid-template-columns:1fr}
+ .heading{gap:12px;margin-bottom:20px}
+ .heading h2{font-size:26px}
+ .card{padding:17px}
+ .topic-group summary{padding:15px}
+ .topic-group .topic-list{padding:0 15px}
+}
+@media(max-width:520px){
+ .nav{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .nav button{font-size:9px;min-height:49px}
+ .stats{gap:8px}
+ .statnum{font-size:24px}
+ .content{padding-left:12px;padding-right:12px}
+ .topic-group summary b{font-size:12px}
+ .topic-count{font-size:9px;padding:4px 6px}
+}
+
 </style>
 </head>
 <body>
@@ -142,7 +208,22 @@ let state=JSON.parse(localStorage.getItem("apofpState")||'{"done":{},"answers":[
 function persist(){localStorage.setItem("apofpState",JSON.stringify(state));renderStats()}
 function go(id){document.querySelectorAll(".view").forEach(v=>v.classList.toggle("active",v.id===id));document.querySelectorAll(".nav button").forEach(b=>b.classList.toggle("active",b.dataset.view===id));window.scrollTo({top:0,behavior:"smooth"});if(id==="desempenho")renderStats()}
 document.getElementById("nav").addEventListener("click",e=>{const b=e.target.closest("button[data-view]");if(b)go(b.dataset.view)});
-function renderTopics(){const basic=document.getElementById("basicTopics"),spec=document.getElementById("a01Topics");topics.forEach((t,i)=>{const box=document.createElement("div");box.className="topic";const title=t[0],desc=t[1];box.innerHTML='<label><input type="checkbox" '+(state.done[i]?'checked':'')+' data-topic="'+i+'"><span><b>'+title+'</b></span></label><small>'+desc+'</small>'; (i===10?spec:basic).appendChild(box)});a01.forEach((t,j)=>{const i=11+j,box=document.createElement("div");box.className="topic";box.innerHTML='<label><input type="checkbox" '+(state.done[i]?'checked':'')+' data-topic="'+i+'"><span>'+t+'</span></label><small>Marque como estudado após compreender a teoria e resolver questões.</small>';spec.appendChild(box)});document.querySelectorAll("[data-topic]").forEach(c=>c.addEventListener("change",e=>{state.done[e.target.dataset.topic]=e.target.checked;persist()}))}
+function renderTopics(){
+ const basic=document.getElementById("basicTopics"),spec=document.getElementById("a01Topics");
+ basic.innerHTML='<div class="section-intro"><div><div class="section-mark">PROVA 1</div><h3>Conhecimentos básicos</h3><p>Disciplinas comuns organizadas individualmente por assunto.</p></div></div>';
+ spec.innerHTML='<div class="section-intro"><div><div class="section-mark">PROVA 2 · ÁREA A01</div><h3>Orçamento e Finanças Públicas</h3><p>Conteúdo específico da sua área de escolha.</p></div></div>';
+ function group(title,desc,items,offset,parent){
+  const details=document.createElement("details");details.className="topic-group";details.open=parent===spec;
+  const count=items.filter((_,j)=>state.done[offset+j]).length;
+  details.innerHTML='<summary><span><b>'+title+'</b><small>'+desc+'</small></span><span class="topic-count">'+count+'/'+items.length+' concluídos</span></summary><div class="topic-list"></div>';
+  const list=details.querySelector(".topic-list");
+  items.forEach((item,j)=>{const idx=offset+j,box=document.createElement("div");box.className="topic";const label=Array.isArray(item)?item[0]:item,description=Array.isArray(item)?item[1]:"Marque após estudar a teoria, revisar a legislação relacionada e resolver questões.";box.innerHTML='<label><input type="checkbox" '+(state.done[idx]?'checked':'')+' data-topic="'+idx+'"><span><b>'+label+'</b></span></label><small>'+description+'</small>';list.appendChild(box)});
+  list.querySelectorAll("[data-topic]").forEach(input=>input.addEventListener("change",e=>{state.done[e.target.dataset.topic]=e.target.checked;persist();details.querySelector(".topic-count").textContent=items.filter((_,j)=>state.done[offset+j]).length+'/'+items.length+' concluídos'}));
+  parent.appendChild(details);
+ }
+ topics.slice(0,10).forEach((item,i)=>group(item[0],item[1],[item],i,basic));
+ group("Conteúdo específico A01","Orçamento, execução e alterações orçamentárias",[[topics[10][0],topics[10][1]],...a01],10,spec);
+}
 function renderStats(){const n=Object.values(state.done).filter(Boolean).length,answers=state.answers,correct=answers.filter(x=>x.ok).length,pct=answers.length?Math.round(correct/answers.length*100):null;["doneCount"].forEach(id=>document.getElementById(id).textContent=n);["qCount","qCount2"].forEach(id=>document.getElementById(id).textContent=answers.length);["correctCount"].forEach(id=>document.getElementById(id).textContent=correct);document.getElementById("wrongCount").textContent=answers.length-correct;["accuracy","accuracy2"].forEach(id=>document.getElementById(id).textContent=pct===null?"—":pct+"%");document.getElementById("dashSubjects").innerHTML=subjects.map((s,i)=>{let done=state.done[i]?100:0;return '<div class="rowline"><span>'+s.name+'</span><b>'+done+'%</b></div><div class="progress"><span style="width:'+done+'%"></span></div>'}).join("");document.getElementById("history").innerHTML=answers.length?answers.slice().reverse().map((a,i)=>'<div class="subject"><div><b>'+a.subject+'</b><small>'+a.question+'</small></div><span class="tag" style="background:'+(a.ok?'#eaf2ed':'#f8eceb')+'">'+(a.ok?'Acerto':'Revisar')+'</span></div>').join(""):"Você ainda não respondeu questões."}
 const questions=[
  {s:"A01 · Orçamento público",q:"A Lei Orçamentária Anual contém dotação insuficiente para determinada despesa. Em regra, qual espécie de crédito adicional é utilizada para reforçar dotação já existente?",o:["Crédito especial","Crédito suplementar","Crédito extraordinário","Operação de crédito por antecipação","Restos a pagar"],a:1,e:"O crédito suplementar reforça dotação orçamentária já existente. O crédito especial atende despesa sem dotação específica; o extraordinário atende despesas urgentes e imprevisíveis, nos termos constitucionais."},
